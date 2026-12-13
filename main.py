@@ -1,3 +1,5 @@
+"""One-line review of being human: two stars, would not reincarnate."""
+
 import os
 
 ENTRY = "Being human: great graphics, awful battery — charges eight hours nightly, still wakes at 3am replaying an awkward wave from 2016: ★★☆☆☆"
